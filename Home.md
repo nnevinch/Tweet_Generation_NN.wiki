@@ -1,4 +1,4 @@
-## Useful articles:
+## Useful articles and links:
 1. [Tweet generation project](https://github.com/minimaxir/tweet-generator?fbclid=IwAR0XckdZ37BMrz0iggxhW5ZvVwR_5dFPkNuLkq7Ap-TQ-XuMWb9bNjpHRus)
 2. [Elon Mask tweets generation project](https://medium.com/@nikkisharma536/what-will-elon-musk-tweet-next-generating-tweets-with-deep-learning-acddfbf42ed6)
 3. [Repos with text generation projects](https://github.com/topics/text-generation)
